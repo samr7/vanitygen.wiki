@@ -1,9 +1,9 @@
-debian < 10
+## debian < 10
 
 * apt install build-essential git libssl-dev libpcre-dev
 * make
 
-arch & debian 10
+## arch & debian 10
 
 **Arch** and Debian 10 currently have two versions of OpenSSL: 1.0 and 1.1. The compilation will fail as vanitygen expects version 1.0 but 1.1 will be picked up by default.
 
